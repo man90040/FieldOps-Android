@@ -1,0 +1,1 @@
+package com.portfolio.field; import org.junit.Test; import static org.junit.Assert.*; public class RulesTest { @Test public void validates() { assertFalse(Rules.valid(" "));assertTrue(Rules.valid("Inspect equipment")); } }
